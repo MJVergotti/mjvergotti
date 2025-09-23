@@ -2,8 +2,8 @@
 [![FU Berlin](https://www.fu-berlin.de/sites/corporate-design/downloads/intern/fu-logo/fu-logo-250708-RGB-s.svg)](https://www.geo.fu-berlin.de/geol/fachrichtungen/pal/mitarbeiter/wissenschaftliche-mitarbeiter/vergotti/index.html).
 [![ResearchGate](https://www.researchgate.net/profile/assets/researchgate-icon.svg)](https://www.researchgate.net/profile/Marina-J-Vergotti)
 [![Bluesky](https://images.bluesky.app/some-bluesky-logo.png)](https://bsky.app/profile/mjvergotti.bsky.social)
-[![ORCID](https://orcid.org/assets/vector/orcid-icon.svg)](https://orcid.org/0000-0000-0000-0000)
-[![Google Scholar](https://scholar.google.com/scholar/images/scholar_logo.png)](https://scholar.google.com/citations?user=Your_User_ID)
+[![ORCID](https://orcid.org/assets/vector/orcid-icon.svg)](https://orcid.org/0000-0001-7443-2015)
+[![Google Scholar](https://scholar.google.com/scholar/images/scholar_logo.png)](https://scholar.google.es/citations?user=RPm363UAAAAJ&hl=fr&oi=ao)
 [![Website](https://commons.wikimedia.org/wiki/File:Wordpress-Logo.svg)](https://marinajvergotti.wordpress.com)
 
 I’m a PhD candidate at [FU Berlin]( https://www.geo.fu-berlin.de/geol/index.html). 
