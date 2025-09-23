@@ -10,4 +10,4 @@ I’m a PhD candidate at [FU Berlin]( https://www.geo.fu-berlin.de/geol/index.ht
 I’m a paleo-oceanographist and marine ecologist, focusing on coral growth and its response to environmental change (marine heatwaves, ocean acidification). I focus on the Mediterranean coral *Cladocora caespitosa*. 
 + **Location** Barcelona (Spain), Berlin (Germany)
 + **Topics of interest** Marine ecology, temperate corals, sclerochronology, geochemistry (boron isotopes), global change
-+ **Tools** R
++ **Skills** R, CoralXDS, CoralCT, Iolite
